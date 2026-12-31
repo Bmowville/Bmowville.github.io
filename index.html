@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Bryan Mowrey is a senior data scientist and software engineer building predictive software, data pipelines, and applications with Python and SQL.">
+    <meta name="description" content="Explore Bryan Mowrey&#39;s work in data science and software engineering, including NYC 311 predictions, SQL and formal proofs in Lean and Rocq.">
     <meta name="theme-color" content="#081918">
     <meta property="og:title" content="Bryan Mowrey | Senior Data Scientist & Software Engineer">
     <meta property="og:description" content="Bryan Mowrey on NYC 311 predictions, data pipelines and formal proofs in Lean and Rocq.">
@@ -63,7 +63,7 @@
             <p class="eyebrow">Senior data scientist · software engineer</p>
             <h1>Which 311 requests will take over a week?</h1>
             <p class="hero-lead">
-              I tested that question on 136,083 New York City service requests. See where the model got it right, where it missed delays, and how I checked the results.
+              I tested a model on 136,083 New York City service requests. Then I used Lean to check how many delays even a perfect ranking would miss with a fixed number of review slots.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read the 311 results</a>
@@ -113,6 +113,7 @@
             <p><small>The review console requires Microsoft Entra sign-in and an assigned application role. The model card and source are public.</small></p>
             <div class="project-links">
               <a href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read results</a>
+              <a href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean">Check the math in Lean</a>
               <a href="https://civicops-ml.vercel.app/" target="_blank" rel="noreferrer">Open app <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md" target="_blank" rel="noreferrer">Model card <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/Bmowville/civicops-ml" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
@@ -163,7 +164,7 @@
           <article class="project-card project-card-dark">
             <p class="project-index">05 / Full Stack</p>
             <h3>SignalBoard</h3>
-            <p>Organize tasks by workspace and see who changed them. Browser tests check the app from sign-in through everyday use.</p>
+            <p>Track open tasks, scheduled focus time and pipeline roles in each workspace. The totals update when you change a task.</p>
             <ul class="tag-list" aria-label="Technologies used"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
             <div class="card-actions">
               <a class="card-link" href="https://flow-azure-beta.vercel.app" target="_blank" rel="noreferrer">Live app <span aria-hidden="true">↗</span></a>
@@ -183,10 +184,11 @@
           <article class="project-card">
             <p class="project-index">Lean 4 / Mathlib</p>
             <h3>When is the best fit line unique?</h3>
-            <p>If every input is the same, different lines can minimize the same squared error. The proof shows exactly when the data determine a single slope and intercept.</p>
+            <p>The first proof shows when the data determine one slope and intercept. A separate proof checks why 13,609 review slots would leave at least 13,070 delays outside the 311 queue.</p>
             <div class="card-actions">
               <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs">Overview</a>
-              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean">Lean proof</a>
+              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean">Regression</a>
+              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean">311 proof</a>
               <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/actions/workflows/proofs.yml">Checks</a>
             </div>
           </article>
@@ -219,6 +221,7 @@
             reproduce failures, and check whether tests and technical answers meet the stated requirements.
             My formal mathematics projects cover regression, sorting and number theory.
           </p>
+          <p>Outside of data work, I built <a href="https://github.com/Bmowville/outpostbuilder-godot">Outpost Builder</a>, a small Godot game about generating power, mining and expanding a base.</p>
           <div class="about-links">
             <a class="button button-primary" href="https://github.com/Bmowville" target="_blank" rel="noreferrer">GitHub profile</a>
             <a class="button button-ink" href="https://www.linkedin.com/in/bryan-mowrey/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -229,7 +232,7 @@
 
     <footer>
       <div class="shell footer-wrap">
-        <p><strong>Bryan Mowrey</strong><br>Data & backend systems</p>
+        <p><strong>Bryan Mowrey</strong><br>Data science and software engineering</p>
         <p><a href="#top">Back to top</a></p>
       </div>
     </footer>
