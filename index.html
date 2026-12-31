@@ -1,19 +1,28 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Bryan Mowrey&#39;s work in data science and software engineering, including NYC 311 predictions, SQL and formal proofs in Lean and Rocq.">
-    <meta name="theme-color" content="#081918">
-    <meta property="og:title" content="Bryan Mowrey | Senior Data Scientist & Software Engineer">
-    <meta property="og:description" content="Bryan Mowrey on NYC 311 predictions, data pipelines and formal proofs in Lean and Rocq.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://bmowville.github.io/">
-    <meta property="og:image" content="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/civicops-ml-showcase.svg">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore Bryan Mowrey&#39;s work in data science and software engineering, including NYC 311 predictions, SQL and formal proofs in Lean and Rocq."
+    />
+    <meta name="theme-color" content="#081918" />
+    <meta property="og:title" content="Bryan Mowrey | Senior Data Scientist & Software Engineer" />
+    <meta
+      property="og:description"
+      content="Bryan Mowrey on NYC 311 predictions, data pipelines and formal proofs in Lean and Rocq."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bmowville.github.io/" />
+    <meta
+      property="og:image"
+      content="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/civicops-ml-showcase.svg"
+    />
     <title>Bryan Mowrey | Senior Data Scientist & Software Engineer</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="styles.css?v=20261230" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -21,10 +30,7 @@
         "name": "Bryan Mowrey",
         "url": "https://bmowville.github.io/",
         "image": "https://avatars.githubusercontent.com/u/177347643?v=4",
-        "sameAs": [
-          "https://github.com/Bmowville",
-          "https://www.linkedin.com/in/bryan-mowrey/"
-        ],
+        "sameAs": ["https://github.com/Bmowville", "https://www.linkedin.com/in/bryan-mowrey/"],
         "knowsAbout": [
           "Data Science",
           "Machine Learning",
@@ -36,204 +42,244 @@
         ]
       }
     </script>
+    <script src="results.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-      <div class="shell nav-wrap">
-        <a class="brand" href="#top" aria-label="Bryan Mowrey, home">
-          <span class="brand-mark" aria-hidden="true">BM</span>
-          <span>Bryan Mowrey</span>
-        </a>
-        <nav aria-label="Primary navigation">
-          <a href="#work">Work</a>
-          <a href="#proofs">Proofs</a>
-          <a href="#about">About</a>
-          <a class="nav-contact" href="https://www.linkedin.com/in/bryan-mowrey/" target="_blank" rel="noreferrer">Connect</a>
-        </nav>
-      </div>
+    <a href="#main" class="skip">Skip to content</a>
+    <header id="top">
+      <nav class="wrap" aria-label="Portfolio">
+        <a class="brand" href="#work" aria-label="Bryan Mowrey, home"
+          ><b>BM</b><span>Bryan Mowrey</span></a
+        >
+        <div>
+          <a href="#work">Work</a><a href="#proofs">Proofs</a><a href="#sql">SQL</a
+          ><a href="#tools">Apps</a><a href="#about">About</a>
+        </div>
+      </nav>
     </header>
-
     <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="shell hero-layout">
-          <div class="hero-copy">
-            <p class="eyebrow">Senior data scientist · software engineer</p>
-            <h1>Which 311 requests will take over a week?</h1>
-            <p class="hero-lead">
-              I tested a model on 136,083 New York City service requests. Then I used Lean to check how many delays even a perfect ranking would miss with a fixed number of review slots.
+      <section id="work" class="lead">
+        <div class="wrap cols">
+          <div>
+            <div class="eyebrow">
+              <span class="byline">Bryan Mowrey / </span
+              ><a href="https://github.com/Bmowville/civicops-ml">CivicOps ML</a>
+            </div>
+            <h1>Which 311 requests took more than a week?</h1>
+            <p>
+              I tested a model on 136,083 New York City service requests. Among the 13,609 it ranked
+              highest, 10,602 took longer than a week to close.
             </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read the 311 results</a>
-              <a class="button button-secondary" href="#proofs">Browse proofs</a>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md"
+                >Read the results</a
+              ><a href="#proofs">Lean proof</a>
             </div>
           </div>
-
-          <aside class="profile-card" aria-label="Technical focus">
-            <div class="profile-topline">
-              <img src="https://avatars.githubusercontent.com/u/177347643?v=4" alt="Bryan Mowrey" width="72" height="72">
-              <div>
-                <p class="profile-name">Bryan Mowrey</p>
-                <p class="profile-role">Senior data scientist & software engineer</p>
+          <figure class="plot">
+            <div class="row">
+              <div class="eyebrow">Jan - Jun 2026</div>
+              <div class="toggle" role="group" aria-label="311 results" hidden>
+                <button aria-pressed="true" data-chart="ranking">Ranking</button
+                ><button aria-pressed="false" data-chart="monthly">By month</button>
               </div>
             </div>
-            <div class="signal-line"><span></span> Projects and tools</div>
-            <ul class="focus-list">
-              <li><span>01</span> Machine-learning systems</li>
-              <li><span>02</span> SQL analytics</li>
-              <li><span>03</span> Python APIs</li>
-              <li><span>04</span> Lean, Mathlib and Rocq</li>
-            </ul>
-          </aside>
-        </div>
-
-        <div class="shell proof-strip" aria-label="Portfolio highlights">
-          <div><strong>2</strong><span>Containerized Python systems</span></div>
-          <div><strong>40</strong><span>SQL case studies</span></div>
-          <div><strong>2</strong><span>Proof assistants</span></div>
+            <div id="ranking">
+              <h3>Share of requests open over a week</h3>
+              <div class="row"><span>All 136,083 requests</span><strong>19.6%</strong></div>
+              <div class="rail"><i style="width: 19.6%"></i></div>
+              <div class="row"><span>Top 10% by score</span><strong>77.9%</strong></div>
+              <div class="rail"><i class="high" style="width: 77.9%"></i></div>
+              <p>
+                That review list caught 39.7% of all delays. The other 16,077 fell outside the list.
+              </p>
+            </div>
+            <div id="monthly" hidden>
+              <h3>Estimated and actual delay rates</h3>
+              <div class="months" id="chart">
+                <span></span><span></span><b>Estimate</b><b>Actual</b>
+              </div>
+              <p>
+                The model underestimated delays in all six months. The largest gap was in March.
+              </p>
+            </div>
+            <figcaption>
+              The test covered three four-hour windows each week. The model used only what was known
+              when each request came in.<br /><a
+                href="https://github.com/Bmowville/civicops-ml/blob/main/reports/diagnostics.json"
+                >Monthly data</a
+              >
+              &nbsp;
+              <a href="https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md"
+                >Model details</a
+              >
+              &nbsp; <a href="https://civicops-ml.vercel.app/">Console (sign-in)</a>
+            </figcaption>
+          </figure>
         </div>
       </section>
-
-      <section class="section shell" id="work">
-        <div class="section-heading">
-          <p class="eyebrow">Selected work</p>
-          <h2>Software and data</h2>
-          <p>Open the reports, check the latest builds or read a SQL solution.</p>
-        </div>
-
-        <article class="project-showcase">
-          <h3 class="visually-hidden">CivicOps ML</h3>
-          <a class="project-showcase-visual" href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md" target="_blank" rel="noreferrer" aria-label="Read the CivicOps ML results">
-            <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/civicops-ml-showcase.svg" alt="CivicOps ML architecture: creation-time data, verified model, human review, Entra roles, Neon audit storage, scheduled model checks, and Vercel hosting" width="1240" height="560">
-          </a>
-          <div class="project-showcase-details">
-            <p>CivicOps estimates which 311 requests will stay open for more than a week. Of the 13,609 requests with the highest scores, 10,602 took longer than a week. That group accounted for 39.7% of all delays in the test.</p>
-            <p><small>The review console requires Microsoft Entra sign-in and an assigned application role. The model card and source are public.</small></p>
-            <div class="project-links">
-              <a href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read results</a>
-              <a href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean">Check the math in Lean</a>
-              <a href="https://civicops-ml.vercel.app/" target="_blank" rel="noreferrer">Open app <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md" target="_blank" rel="noreferrer">Model card <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/Bmowville/civicops-ml" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
+      <section class="section wrap" id="proofs">
+        <div class="eyebrow">Formal mathematics</div>
+        <h2>Two proofs you can check</h2>
+        <div class="cols">
+          <article>
+            <h3>
+              <a href="https://github.com/Bmowville/lean-prediction-proofs">Lean 4 and Mathlib</a>
+            </h3>
+            <p>
+              There were 26,679 delays and only 13,609 review slots. Even a perfect ranking would
+              have missed at least 13,070 delays. The proof separates that limit from the 3,007
+              extra misses in the model ranking.
+            </p>
+            <div class="actions">
+              <a
+                href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean"
+                >Read the proof</a
+              ><a
+                href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean"
+                >Least squares</a
+              ><a
+                href="https://github.com/Bmowville/lean-prediction-proofs/actions/workflows/proofs.yml"
+                >Build history</a
+              >
             </div>
-          </div>
-        </article>
-
-        <article class="project-showcase">
-          <h3 class="visually-hidden">DataOps Observability API</h3>
-          <a class="project-showcase-visual" href="https://dataops-observability-api.vercel.app/dashboard" target="_blank" rel="noreferrer" aria-label="Open the DataOps Observability API live dashboard">
-            <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations system: pipeline runs, quality checks, alert delivery, ownership, durable Neon storage, and Vercel hosting" width="1240" height="560" loading="lazy">
-          </a>
-          <div class="project-showcase-details">
-            <p>Track pipeline runs, see which data checks failed and open the latest build logs directly from GitHub.</p>
-            <p><small>Public read-only dashboard. Ingestion writes require an API key.</small></p>
-            <div class="project-links">
-              <a href="https://dataops-observability-api.vercel.app/dashboard" target="_blank" rel="noreferrer">Live dashboard <span aria-hidden="true">↗</span></a>
-              <a href="https://dataops-observability-api.vercel.app/docs" target="_blank" rel="noreferrer">API documentation <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/Bmowville/dataops-observability-api" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-showcase">
-          <h3 class="visually-hidden">SQL Mini Challenges</h3>
-          <a class="project-showcase-visual" href="https://bmowville.github.io/sql-mini-challenges/" target="_blank" rel="noreferrer" aria-label="Open the SQL Mini Challenges project site">
-            <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/sql-mini-challenges-showcase.svg" alt="SQL Mini Challenges analytics practice: forty challenges, validated outputs, four learning paths, and a SQL code workbench" width="1240" height="560" loading="lazy">
-          </a>
-          <div class="project-showcase-details">
-            <p>Explore 40 SQL problems with datasets, queries and tests. Topics include inventory, customer retention and revenue.</p>
-            <div class="project-links">
-              <a href="https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk">Inventory problem</a>
-              <a href="https://bmowville.github.io/sql-mini-challenges/" target="_blank" rel="noreferrer">Project site <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/Bmowville/sql-mini-challenges" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </article>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <p class="project-index">04 / Data Engineering</p>
-            <h3>Data Engineering Lab</h3>
-            <p>Follow public data from a CSV file or an API through quality checks, a SQLite database and a report.</p>
-            <ul class="tag-list" aria-label="Technologies used"><li>Python</li><li>pandas</li><li>SQL</li><li>SQLite</li></ul>
-            <a class="card-link" href="https://github.com/Bmowville/data-engineering-lab" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
           </article>
-
-          <article class="project-card project-card-dark">
-            <p class="project-index">05 / Full Stack</p>
-            <h3>SignalBoard</h3>
-            <p>Track open tasks, scheduled focus time and pipeline roles in each workspace. The totals update when you change a task.</p>
-            <ul class="tag-list" aria-label="Technologies used"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
-            <div class="card-actions">
-              <a class="card-link" href="https://flow-azure-beta.vercel.app" target="_blank" rel="noreferrer">Live app <span aria-hidden="true">↗</span></a>
-              <a class="card-link" href="https://github.com/Bmowville/flow" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
+          <article>
+            <h3><a href="https://github.com/Bmowville/rocq-proofs">Rocq (Coq)</a></h3>
+            <p>
+              Two flights are both ten minutes late. Sorting by delay could put either one first.
+              This proof shows that insertion sort keeps them in their original order.
+            </p>
+            <div class="actions">
+              <a href="https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v"
+                >Read the proof</a
+              ><a href="https://github.com/Bmowville/rocq-proofs/actions/workflows/proofs.yml"
+                >Build history</a
+              >
             </div>
           </article>
         </div>
       </section>
-
-      <section class="section shell" id="proofs">
-        <div class="section-heading">
-          <p class="eyebrow">Lean 4 and Rocq</p>
-          <h2>Formal mathematics</h2>
-          <p>Each project includes the argument, the proof files and a record of the checks GitHub runs after each change.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <p class="project-index">Lean 4 / Mathlib</p>
-            <h3>When is the best fit line unique?</h3>
-            <p>The first proof shows when the data determine one slope and intercept. A separate proof checks why 13,609 review slots would leave at least 13,070 delays outside the 311 queue.</p>
-            <div class="card-actions">
-              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs">Overview</a>
-              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean">Regression</a>
-              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/ReviewBudget.lean">311 proof</a>
-              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/actions/workflows/proofs.yml">Checks</a>
-            </div>
-          </article>
-          <article class="project-card project-card-dark">
-            <p class="project-index">Rocq / Coq</p>
-            <h3>What happens when two records tie?</h3>
-            <p>Insertion sort keeps tied records in their original order. This project proves why and shows how a sorted list can still get the order of ties wrong.</p>
-            <div class="card-actions">
-              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs">All three topics</a>
-              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v">Sorting proof</a>
-              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs/actions/workflows/proofs.yml">Checks</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section shell about" id="about">
-        <div>
-          <p class="eyebrow">About</p>
-          <h2>Bryan Mowrey</h2>
-        </div>
-        <div class="about-copy">
+      <section class="section light" id="sql">
+        <div class="wrap">
+          <div class="eyebrow">SQL Mini Challenges</div>
+          <h2>Try a SQL problem</h2>
           <p>
-            I am a senior data scientist and software engineer with a master's degree in Data Science.
-            My work includes predictive models, A/B testing, data pipelines, APIs, and application development.
-            I lead projects through deployment and train data scientists and junior colleagues.
+            Choose a problem to see the results, the query and the tables it uses. Open it in SQLite
+            to make changes and check your answer.
+          </p>
+          <div class="actions">
+            <a
+              id="try"
+              class="primary"
+              href="https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk"
+              >Run the inventory query</a
+            ><a href="https://bmowville.github.io/sql-mini-challenges/#challenge-finder"
+              >Browse by topic</a
+            >
+          </div>
+          <div class="workbench" hidden>
+            <label for="choice">Choose one of 40 problems</label
+            ><select id="choice"></select>
+            <h3 id="problem" class="offscreen"></h3>
+            <p id="intro"></p>
+            <details id="more">
+              <summary>Full prompt</summary>
+              <p id="brief"></p>
+            </details>
+            <div class="toggle" role="group" aria-label="SQL files">
+              <button data-view="results" aria-pressed="true">Results</button
+              ><button data-view="solution" aria-pressed="false">Query</button
+              ><button data-view="schema" aria-pressed="false">Tables</button>
+            </div>
+            <div id="panel"></div>
+            <div class="row">
+              <div class="note">Expected results from the practice data.</div>
+              <a id="source">Source on GitHub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="tools">
+        <div class="eyebrow">Software</div>
+        <h2>Apps and data pipelines</h2>
+        <div class="project">
+          <h3>
+            <a href="https://github.com/Bmowville/data-engineering-lab">Data Engineering Lab</a>
+          </h3>
+          <p>
+            A weather job collects readings from four cities every six hours. It checks for missing
+            measurements and saves the results as CSV and SQLite files.
+          </p>
+          <a href="https://github.com/Bmowville/data-engineering-lab/actions/workflows/weather.yml"
+            >Weather reports</a
+          >
+        </div>
+        <div class="project">
+          <h3><a href="https://github.com/Bmowville/dataops-observability-api">DataOps</a></h3>
+          <p>
+            Check the weather job's latest run and see which checks passed. The dashboard lists
+            GitHub builds separately.
+            <a href="https://dataops-observability-api.vercel.app/docs">API docs</a>
+          </p>
+          <a href="https://dataops-observability-api.vercel.app/dashboard">Live dashboard</a>
+        </div>
+        <div class="project">
+          <h3><a href="https://github.com/Bmowville/flow">SignalBoard</a></h3>
+          <p>
+            Explore tasks, scheduled focus time and team activity in a shared workspace. The demo
+            sign-in is filled in.
+          </p>
+          <a href="https://flow-azure-beta.vercel.app/">Open demo</a>
+        </div>
+        <div class="project">
+          <h3><a href="https://github.com/Bmowville/outpostbuilder-godot">Outpost Builder</a></h3>
+          <p>
+            Place generators, mine resources and store power in a Godot game. Use a keyboard and
+            mouse. <a href="https://github.com/Bmowville/outpostbuilder-godot#controls">Controls</a>
+          </p>
+          <a href="https://bmowville.github.io/outpostbuilder-godot/">Play on desktop</a>
+        </div>
+      </section>
+      <section class="section light" id="about">
+        <div class="wrap">
+          <div class="eyebrow">About</div>
+          <h2>
+            <img
+              src="https://avatars.githubusercontent.com/u/177347643?v=4"
+              width="64"
+              height="64"
+              loading="lazy"
+              alt=""
+            />Bryan Mowrey
+          </h2>
+
+          <p>
+            I am a senior data scientist and software engineer with a master's degree in Data
+            Science. My work includes predictive models, A/B testing, data pipelines, APIs, and
+            application development. I lead projects through deployment and train data scientists
+            and junior colleagues.
           </p>
           <p>
-            I work with Python, SQL, BigQuery, Snowflake, Databricks, and REST APIs. At Mercor, I review source code,
-            reproduce failures, and check whether tests and technical answers meet the stated requirements.
-            My formal mathematics projects cover regression, sorting and number theory.
+            I work with Python, SQL, BigQuery, Snowflake, Databricks, and REST APIs. At Mercor, I
+            review source code, reproduce failures, and check whether tests and technical answers
+            meet the stated requirements. My formal mathematics projects cover regression, sorting
+            and number theory.
           </p>
-          <p>Outside of data work, I built <a href="https://github.com/Bmowville/outpostbuilder-godot">Outpost Builder</a>, a small Godot game about generating power, mining and expanding a base.</p>
-          <div class="about-links">
-            <a class="button button-primary" href="https://github.com/Bmowville" target="_blank" rel="noreferrer">GitHub profile</a>
-            <a class="button button-ink" href="https://www.linkedin.com/in/bryan-mowrey/" target="_blank" rel="noreferrer">LinkedIn</a>
+
+          <div class="actions">
+            <a href="https://github.com/Bmowville">GitHub profile</a
+            ><a href="https://www.linkedin.com/in/bryan-mowrey/">LinkedIn</a>
           </div>
         </div>
       </section>
     </main>
-
-    <footer>
-      <div class="shell footer-wrap">
-        <p><strong>Bryan Mowrey</strong><br>Data science and software engineering</p>
-        <p><a href="#top">Back to top</a></p>
+    <footer class="wrap">
+      <div class="row">
+        <span class="note">Bryan Mowrey / Data science and software engineering</span
+        ><a href="#work">Back to top</a>
       </div>
     </footer>
   </body>
