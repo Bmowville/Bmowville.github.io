@@ -1,6 +1,6 @@
 # Bryan Mowrey Portfolio
 
-Source for [bmowville.github.io](https://bmowville.github.io/), a lightweight portfolio for selected data, analytics, backend, and full-stack projects.
+Source for [bmowville.github.io](https://bmowville.github.io/), a portfolio of data projects, software and formal proofs in Lean and Rocq.
 
 ## Technical profile
 

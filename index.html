@@ -6,7 +6,7 @@
     <meta name="description" content="Bryan Mowrey is a senior data scientist and software engineer building predictive software, data pipelines, and applications with Python and SQL.">
     <meta name="theme-color" content="#081918">
     <meta property="og:title" content="Bryan Mowrey | Senior Data Scientist & Software Engineer">
-    <meta property="og:description" content="Selected work in machine learning, data engineering, SQL analytics, Python APIs, observability, and full-stack development.">
+    <meta property="og:description" content="Bryan Mowrey on NYC 311 predictions, data pipelines and formal proofs in Lean and Rocq.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bmowville.github.io/">
     <meta property="og:image" content="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/civicops-ml-showcase.svg">
@@ -31,7 +31,8 @@
           "SQL Analytics",
           "Data Engineering",
           "Python APIs",
-          "Observability"
+          "Observability",
+          "Formal mathematics"
         ]
       }
     </script>
@@ -47,7 +48,7 @@
         </a>
         <nav aria-label="Primary navigation">
           <a href="#work">Work</a>
-          <a href="#approach">Approach</a>
+          <a href="#proofs">Proofs</a>
           <a href="#about">About</a>
           <a class="nav-contact" href="https://www.linkedin.com/in/bryan-mowrey/" target="_blank" rel="noreferrer">Connect</a>
         </nav>
@@ -60,14 +61,13 @@
         <div class="shell hero-layout">
           <div class="hero-copy">
             <p class="eyebrow">Senior data scientist · software engineer</p>
-            <h1>Data systems built for real use.</h1>
+            <h1>Which 311 requests will take over a week?</h1>
             <p class="hero-lead">
-              I build predictive software, data pipelines, and applications. I lead projects through testing
-              and deployment, train data scientists, and review code and technical work.
+              I tested that question on 136,083 New York City service requests. See where the model got it right, where it missed delays, and how I checked the results.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#work">Explore selected work</a>
-              <a class="button button-secondary" href="https://github.com/Bmowville" target="_blank" rel="noreferrer">View GitHub</a>
+              <a class="button button-primary" href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read the 311 results</a>
+              <a class="button button-secondary" href="#proofs">Browse proofs</a>
             </div>
           </div>
 
@@ -79,12 +79,12 @@
                 <p class="profile-role">Senior data scientist & software engineer</p>
               </div>
             </div>
-            <div class="signal-line"><span></span> Building and deploying working software</div>
+            <div class="signal-line"><span></span> Projects and tools</div>
             <ul class="focus-list">
               <li><span>01</span> Machine-learning systems</li>
               <li><span>02</span> SQL analytics</li>
               <li><span>03</span> Python APIs</li>
-              <li><span>04</span> Delivery & observability</li>
+              <li><span>04</span> Lean, Mathlib and Rocq</li>
             </ul>
           </aside>
         </div>
@@ -92,26 +92,27 @@
         <div class="shell proof-strip" aria-label="Portfolio highlights">
           <div><strong>2</strong><span>Containerized Python systems</span></div>
           <div><strong>40</strong><span>SQL case studies</span></div>
-          <div><strong>CI</strong><span>Validated releases</span></div>
+          <div><strong>2</strong><span>Proof assistants</span></div>
         </div>
       </section>
 
       <section class="section shell" id="work">
         <div class="section-heading">
           <p class="eyebrow">Selected work</p>
-          <h2>Projects with working software behind them.</h2>
-          <p>Each project includes a runnable path, visible output, and the implementation details needed to inspect how it works.</p>
+          <h2>Software and data</h2>
+          <p>Open the reports, check the latest builds or read a SQL solution.</p>
         </div>
 
         <article class="project-showcase">
           <h3 class="visually-hidden">CivicOps ML</h3>
-          <a class="project-showcase-visual" href="https://civicops-ml.vercel.app/" target="_blank" rel="noreferrer" aria-label="Open the CivicOps ML review application">
+          <a class="project-showcase-visual" href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md" target="_blank" rel="noreferrer" aria-label="Read the CivicOps ML results">
             <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/civicops-ml-showcase.svg" alt="CivicOps ML architecture: creation-time data, verified model, human review, Entra roles, Neon audit storage, scheduled model checks, and Vercel hosting" width="1240" height="560">
           </a>
           <div class="project-showcase-details">
-            <p>A machine-learning system for authenticated NYC 311 resolution-risk review, with verified artifacts, required human decisions, and durable audit records.</p>
+            <p>CivicOps estimates which 311 requests will stay open for more than a week. Of the 13,609 requests with the highest scores, 10,602 took longer than a week. That group accounted for 39.7% of all delays in the test.</p>
             <p><small>The review console requires Microsoft Entra sign-in and an assigned application role. The model card and source are public.</small></p>
             <div class="project-links">
+              <a href="https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md">Read results</a>
               <a href="https://civicops-ml.vercel.app/" target="_blank" rel="noreferrer">Open app <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/Bmowville/civicops-ml/blob/main/MODEL_CARD.md" target="_blank" rel="noreferrer">Model card <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/Bmowville/civicops-ml" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
@@ -125,7 +126,7 @@
             <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/dataops-observability-showcase.svg" alt="DataOps Observability API operations system: pipeline runs, quality checks, alert delivery, ownership, durable Neon storage, and Vercel hosting" width="1240" height="560" loading="lazy">
           </a>
           <div class="project-showcase-details">
-            <p>A FastAPI operations service for pipeline runs, data-quality checks, webhook alerts, metrics, ownership, and operational runbooks.</p>
+            <p>Track pipeline runs, see which data checks failed and open the latest build logs directly from GitHub.</p>
             <p><small>Public read-only dashboard. Ingestion writes require an API key.</small></p>
             <div class="project-links">
               <a href="https://dataops-observability-api.vercel.app/dashboard" target="_blank" rel="noreferrer">Live dashboard <span aria-hidden="true">↗</span></a>
@@ -141,8 +142,9 @@
             <img src="https://raw.githubusercontent.com/Bmowville/Bmowville/main/assets/sql-mini-challenges-showcase.svg" alt="SQL Mini Challenges analytics practice: forty challenges, validated outputs, four learning paths, and a SQL code workbench" width="1240" height="560" loading="lazy">
           </a>
           <div class="project-showcase-details">
-            <p>Forty validated SQL case studies covering cohorts, retention, revenue, window functions, date spines, sessionization, and data-engineering patterns.</p>
+            <p>Explore 40 SQL problems with datasets, queries and tests. Topics include inventory, customer retention and revenue.</p>
             <div class="project-links">
+              <a href="https://bmowville.github.io/sql-mini-challenges/challenge.html?id=038_inventory_stockout_risk">Inventory problem</a>
               <a href="https://bmowville.github.io/sql-mini-challenges/" target="_blank" rel="noreferrer">Project site <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/Bmowville/sql-mini-challenges" target="_blank" rel="noreferrer">Source <span aria-hidden="true">↗</span></a>
             </div>
@@ -153,7 +155,7 @@
           <article class="project-card">
             <p class="project-index">04 / Data Engineering</p>
             <h3>Data Engineering Lab</h3>
-            <p>Reproducible CSV and API ingestion pipelines that clean, validate, load SQLite, execute analytics SQL, and produce inspectable reports.</p>
+            <p>Follow public data from a CSV file or an API through quality checks, a SQLite database and a report.</p>
             <ul class="tag-list" aria-label="Technologies used"><li>Python</li><li>pandas</li><li>SQL</li><li>SQLite</li></ul>
             <a class="card-link" href="https://github.com/Bmowville/data-engineering-lab" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a>
           </article>
@@ -161,7 +163,7 @@
           <article class="project-card project-card-dark">
             <p class="project-index">05 / Full Stack</p>
             <h3>SignalBoard</h3>
-            <p>A multi-tenant productivity dashboard with authenticated workspaces, task workflows, activity history, database models, and browser-level tests.</p>
+            <p>Organize tasks by workspace and see who changed them. Browser tests check the app from sign-in through everyday use.</p>
             <ul class="tag-list" aria-label="Technologies used"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
             <div class="card-actions">
               <a class="card-link" href="https://flow-azure-beta.vercel.app" target="_blank" rel="noreferrer">Live app <span aria-hidden="true">↗</span></a>
@@ -171,36 +173,40 @@
         </div>
       </section>
 
-      <section class="section approach" id="approach">
-        <div class="shell">
-          <div class="section-heading section-heading-light">
-            <p class="eyebrow">How I build</p>
-            <h2>Useful output, supported by evidence.</h2>
-          </div>
-          <div class="approach-grid">
-            <article>
-              <span>01</span>
-              <h3>Clear data paths</h3>
-              <p>Inputs, transformations, storage, and outputs are explicit enough to follow from a clean checkout.</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Automated validation</h3>
-              <p>Tests, type checks, migrations, container checks, and CI gates establish that the documented path works.</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Operational visibility</h3>
-              <p>Health checks, metrics, alerting, release history, and runbooks make the software inspectable after deployment.</p>
-            </article>
-          </div>
+      <section class="section shell" id="proofs">
+        <div class="section-heading">
+          <p class="eyebrow">Lean 4 and Rocq</p>
+          <h2>Formal mathematics</h2>
+          <p>Each project includes the argument, the proof files and a record of the checks GitHub runs after each change.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-index">Lean 4 / Mathlib</p>
+            <h3>When is the best fit line unique?</h3>
+            <p>If every input is the same, different lines can minimize the same squared error. The proof shows exactly when the data determine a single slope and intercept.</p>
+            <div class="card-actions">
+              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs">Overview</a>
+              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/blob/main/PredictionProofs/LeastSquares.lean">Lean proof</a>
+              <a class="card-link" href="https://github.com/Bmowville/lean-prediction-proofs/actions/workflows/proofs.yml">Checks</a>
+            </div>
+          </article>
+          <article class="project-card project-card-dark">
+            <p class="project-index">Rocq / Coq</p>
+            <h3>What happens when two records tie?</h3>
+            <p>Insertion sort keeps tied records in their original order. This project proves why and shows how a sorted list can still get the order of ties wrong.</p>
+            <div class="card-actions">
+              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs">All three topics</a>
+              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs/blob/main/StableSort.v">Sorting proof</a>
+              <a class="card-link" href="https://github.com/Bmowville/rocq-proofs/actions/workflows/proofs.yml">Checks</a>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section shell about" id="about">
         <div>
           <p class="eyebrow">About</p>
-          <h2>Practical engineering grounded in data.</h2>
+          <h2>Bryan Mowrey</h2>
         </div>
         <div class="about-copy">
           <p>
@@ -211,7 +217,7 @@
           <p>
             I work with Python, SQL, BigQuery, Snowflake, Databricks, and REST APIs. At Mercor, I review source code,
             reproduce failures, and check whether tests and technical answers meet the stated requirements.
-            The projects here show the software, tests, and model results behind that work.
+            My formal mathematics projects cover regression, sorting and number theory.
           </p>
           <div class="about-links">
             <a class="button button-primary" href="https://github.com/Bmowville" target="_blank" rel="noreferrer">GitHub profile</a>
@@ -224,7 +230,7 @@
     <footer>
       <div class="shell footer-wrap">
         <p><strong>Bryan Mowrey</strong><br>Data & backend systems</p>
-        <p>Built as a lightweight, accessible static site.</p>
+        <p><a href="#top">Back to top</a></p>
       </div>
     </footer>
   </body>
