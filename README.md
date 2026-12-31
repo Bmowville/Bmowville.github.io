@@ -1,15 +1,8 @@
-# Bryan Mowrey Portfolio
+# Bryan Mowrey
 
-Source for [bmowville.github.io](https://bmowville.github.io/), a portfolio of data projects, software and formal proofs in Lean and Rocq.
+This is the code for [my website](https://bmowville.github.io/). The site runs on GitHub Pages. I used HTML, CSS and a little JavaScript for the charts and the SQL problems.
 
-## Technical profile
-
-- Semantic HTML with structured metadata
-- Responsive CSS without a framework or runtime dependency
-- Accessible navigation, visible focus states, and reduced-motion support
-- Static deployment through GitHub Pages
-
-## Data sources
+## Where the numbers come from
 
 The two chart views show the January through June 2026 test in [CivicOps ML](https://github.com/Bmowville/civicops-ml/blob/main/docs/results.md). The six monthly averages in results.js come from [diagnostics.json](https://github.com/Bmowville/civicops-ml/blob/main/reports/diagnostics.json).
 
@@ -17,7 +10,7 @@ The SQL section reads the [published challenge data](https://bmowville.github.io
 
 ## Local preview
 
-From the repository root:
+Run this command in the folder that contains index.html.
 
 ```bash
 python -m http.server 8000
